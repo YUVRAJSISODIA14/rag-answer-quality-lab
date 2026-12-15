@@ -1,1 +1,7 @@
-
+sentence-transformers
+faiss-cpu
+numpy
+rank-bm25
+ragas
+datasets
+python-dotenv
