@@ -47,5 +47,41 @@
     "question": "Which 2017 paper introduced the transformer architecture?",
     "reference_answer": "Attention Is All You Need",
     "source_file": "transformer_deep_learning.txt"
+  },
+  {
+    "id": 8,
+    "type": "lookup",
+    "question": "What does a word embedding typically look like, and what does closeness in the vector space mean?",
+    "reference_answer": "A real-valued vector that encodes the meaning of the word, so that words closer together in the vector space are expected to be similar in meaning.",
+    "source_file": "word_embedding.txt"
+  },
+  {
+    "id": 9,
+    "type": "lookup",
+    "question": "Who created word2vec, and in what year?",
+    "reference_answer": "A team at Google led by Tomas Mikolov created it in 2013.",
+    "source_file": "word_embedding.txt"
+  },
+  {
+    "id": 10,
+    "type": "lookup",
+    "question": "Who proposed the idea that a word is characterized by the company it keeps, and when?",
+    "reference_answer": "John Rupert Firth, in a 1957 article.",
+    "source_file": "word_embedding.txt"
+  },
+  {
+    "id": 11,
+    "type": "multi_chunk",
+    "question": "What is the main limitation of static word embeddings, and how do contextual embeddings such as BERT address it?",
+    "reference_answer": "Static embeddings give words with multiple meanings a single vector, so polysemy and homonymy are not handled properly. Contextual embeddings like ELMo and BERT work at the token level, so each occurrence of a word gets its own embedding.",
+    "source_file": "word_embedding.txt"
+  },
+  {
+    "id": 12,
+    "type": "lookup",
+    "question": "What is Sentence-BERT and how does it modify BERT?",
+    "reference_answer": "Sentence-BERT (SentenceTransformers) is an approach for representing sentences that modifies pre-trained BERT using siamese and triplet network structures.",
+    "source_file": "word_embedding.txt"
   }
 ]
+
