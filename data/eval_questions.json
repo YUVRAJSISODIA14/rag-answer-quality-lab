@@ -110,6 +110,27 @@
     "question": "Which free parameters does BM25 use, and what values are usually chosen for them?",
     "reference_answer": "BM25 uses k1 and b. Without advanced optimization, k1 is usually chosen in the range 1.2 to 2.0 and b is usually 0.75.",
     "source_file": "okapi_bm25.txt"
+  },
+  {
+    "id": 17,
+    "type": "lookup",
+    "question": "What is cosine similarity, and what range of values can it take?",
+    "reference_answer": "It is the cosine of the angle between two non-zero vectors, which equals their dot product divided by the product of their lengths. It always lies in the interval [-1, +1].",
+    "source_file": "cosine_similarity.txt"
+  },
+  {
+    "id": 18,
+    "type": "lookup",
+    "question": "Why is cosine similarity useful for comparing documents in information retrieval?",
+    "reference_answer": "Each document is a vector of word counts, and cosine similarity measures how similar two documents are likely to be in subject matter independently of their length. Because term frequencies cannot be negative, the value ranges from 0 to 1.",
+    "source_file": "cosine_similarity.txt"
+  },
+  {
+    "id": 19,
+    "type": "multi_chunk",
+    "question": "How do cosine similarity and BM25 each deal with differences in document length?",
+    "reference_answer": "Cosine similarity depends only on the angle between the vectors, not their magnitudes, so it normalizes for document length. BM25 includes the document length |D| relative to the average document length avgdl in its scoring formula, controlled by the parameter b.",
+    "source_file": "cosine_similarity.txt + okapi_bm25.txt"
   }
 ]
 
