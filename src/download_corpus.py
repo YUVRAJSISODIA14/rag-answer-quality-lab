@@ -11,6 +11,20 @@ TITLES = [
     "Word embedding",
     "Retrieval-augmented generation",
     "Natural language processing",
+    "Large language model",
+    "Attention (machine learning)",
+    "Word2vec",
+    "Recurrent neural network",
+    "Long short-term memory",
+    "Information retrieval",
+    "Okapi BM25",
+    "Tf–idf",
+    "Cosine similarity",
+    "Vector database",
+    "Question answering",
+    "Sentiment analysis",
+    "Machine translation",
+    "Prompt engineering",
 ]
 
 out = pathlib.Path("data")
