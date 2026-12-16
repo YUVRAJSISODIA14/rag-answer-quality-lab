@@ -82,6 +82,34 @@
     "question": "What is Sentence-BERT and how does it modify BERT?",
     "reference_answer": "Sentence-BERT (SentenceTransformers) is an approach for representing sentences that modifies pre-trained BERT using siamese and triplet network structures.",
     "source_file": "word_embedding.txt"
+  },
+  {
+    "id": 13,
+    "type": "lookup",
+    "question": "What does BM stand for in Okapi BM25, and what is the function used for?",
+    "reference_answer": "BM stands for best matching. It is a ranking function used by search engines to estimate the relevance of documents to a given search query.",
+    "source_file": "okapi_bm25.txt"
+  },
+  {
+    "id": 14,
+    "type": "lookup",
+    "question": "Where does the name Okapi in Okapi BM25 come from?",
+    "reference_answer": "From the Okapi information retrieval system, the first system to use the function, implemented at London's City University in the 1980s and 1990s.",
+    "source_file": "okapi_bm25.txt"
+  },
+  {
+    "id": 15,
+    "type": "multi_chunk",
+    "question": "How does BM25 represent and match text compared with word embeddings?",
+    "reference_answer": "BM25 is a bag-of-words function that ranks documents by the query terms appearing in them, regardless of their proximity. Word embeddings instead map words to real-valued vectors that encode meaning, so words closer in the vector space are expected to be similar in meaning.",
+    "source_file": "okapi_bm25.txt + word_embedding.txt"
+  },
+  {
+    "id": 16,
+    "type": "lookup",
+    "question": "Which free parameters does BM25 use, and what values are usually chosen for them?",
+    "reference_answer": "BM25 uses k1 and b. Without advanced optimization, k1 is usually chosen in the range 1.2 to 2.0 and b is usually 0.75.",
+    "source_file": "okapi_bm25.txt"
   }
 ]
 
