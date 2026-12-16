@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "type": "lookup",
+    "question": "Which company developed BERT?",
+    "reference_answer": "Google",
+    "source_file": "bert_language_model.txt"
+  },
+  {
+    "id": 2,
+    "type": "lookup",
+    "question": "Which 2017 paper introduced the transformer architecture?",
+    "reference_answer": "Attention Is All You Need",
+    "source_file": "transformer_deep_learning.txt"
+  },
+  {
+    "id": 3,
+    "type": "multi_chunk",
+    "question": "How do word embeddings differ from TF-IDF representations of text?",
+    "reference_answer": "WRITE THIS FROM THE word_embedding AND tf_idf FILES",
+    "source_file": "word_embedding.txt + tf_idf.txt"
+  },
+  {
+    "id": 4,
+    "type": "unanswerable",
+    "question": "Who won the 2024 Nobel Prize in Physics?",
+    "reference_answer": "NOT IN CORPUS",
+    "source_file": "none"
+  }
+]
