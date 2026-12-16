@@ -40,5 +40,12 @@
     "question": "What smaller BERT models were released in 2020, and how small was the smallest?",
     "reference_answer": "24 smaller models were released on March 11, 2020; the smallest, BERT-TINY, has 4 million parameters.",
     "source_file": "bert_language_model.txt"
+  },
+  {
+    "id": 7,
+    "type": "lookup",
+    "question": "Which 2017 paper introduced the transformer architecture?",
+    "reference_answer": "Attention Is All You Need",
+    "source_file": "transformer_deep_learning.txt"
   }
 ]
