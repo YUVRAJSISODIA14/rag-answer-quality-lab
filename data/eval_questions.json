@@ -131,6 +131,20 @@
     "question": "How do cosine similarity and BM25 each deal with differences in document length?",
     "reference_answer": "Cosine similarity depends only on the angle between the vectors, not their magnitudes, so it normalizes for document length. BM25 includes the document length |D| relative to the average document length avgdl in its scoring formula, controlled by the parameter b.",
     "source_file": "cosine_similarity.txt + okapi_bm25.txt"
+  },
+  {
+    "id": 20,
+    "type": "unanswerable",
+    "question": "What was the total training cost of BERT-LARGE in US dollars?",
+    "reference_answer": "NOT IN CORPUS. The corpus gives a cost only for BERT-BASE (about 500 USD), not for BERT-LARGE.",
+    "source_file": "none"
+  },
+  {
+    "id": 21,
+    "type": "unanswerable",
+    "question": "Which programming language was word2vec originally written in?",
+    "reference_answer": "NOT IN CORPUS. The corpus only mentions language implementations of doc2vec (C, Python, Java/Scala), not the original word2vec.",
+    "source_file": "none"
   }
 ]
 
