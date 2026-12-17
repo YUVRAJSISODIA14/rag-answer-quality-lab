@@ -4,27 +4,27 @@
     "type": "lookup",
     "file_hit": true,
     "all_files": true,
-    "coverage": 0.67,
-    "top_chunk": "bert_language_model_11",
-    "top_score": 0.533
+    "coverage": 0.17,
+    "top_chunk": "bert_language_model_1",
+    "top_score": 0.508
   },
   {
     "id": 2,
     "type": "lookup",
     "file_hit": true,
     "all_files": true,
-    "coverage": 0.4,
-    "top_chunk": "bert_language_model_2",
-    "top_score": 0.652
+    "coverage": 0.8,
+    "top_chunk": "bert_language_model_4",
+    "top_score": 0.643
   },
   {
     "id": 3,
     "type": "lookup",
     "file_hit": true,
     "all_files": true,
-    "coverage": 0.71,
-    "top_chunk": "bert_language_model_4",
-    "top_score": 0.655
+    "coverage": 1.0,
+    "top_chunk": "bert_language_model_8",
+    "top_score": 0.664
   },
   {
     "id": 4,
@@ -32,8 +32,8 @@
     "file_hit": true,
     "all_files": true,
     "coverage": 1.0,
-    "top_chunk": "bert_language_model_9",
-    "top_score": 0.576
+    "top_chunk": "bert_language_model_1",
+    "top_score": 0.591
   },
   {
     "id": 5,
@@ -41,8 +41,8 @@
     "file_hit": true,
     "all_files": true,
     "coverage": 0.83,
-    "top_chunk": "bert_language_model_0",
-    "top_score": 0.495
+    "top_chunk": "bert_language_model_1",
+    "top_score": 0.565
   },
   {
     "id": 6,
@@ -50,8 +50,8 @@
     "file_hit": true,
     "all_files": true,
     "coverage": 1.0,
-    "top_chunk": "bert_language_model_4",
-    "top_score": 0.563
+    "top_chunk": "bert_language_model_2",
+    "top_score": 0.631
   },
   {
     "id": 7,
@@ -59,8 +59,8 @@
     "file_hit": true,
     "all_files": true,
     "coverage": 1.0,
-    "top_chunk": "transformer_deep_learning_32",
-    "top_score": 0.478
+    "top_chunk": "transformer_deep_learning_2",
+    "top_score": 0.543
   },
   {
     "id": 8,
@@ -68,8 +68,8 @@
     "file_hit": true,
     "all_files": true,
     "coverage": 0.92,
-    "top_chunk": "word_embedding_3",
-    "top_score": 0.639
+    "top_chunk": "word_embedding_0",
+    "top_score": 0.691
   },
   {
     "id": 9,
@@ -78,7 +78,7 @@
     "all_files": true,
     "coverage": 1.0,
     "top_chunk": "word2vec_0",
-    "top_score": 0.591
+    "top_score": 0.63
   },
   {
     "id": 10,
@@ -86,17 +86,17 @@
     "file_hit": true,
     "all_files": true,
     "coverage": 1.0,
-    "top_chunk": "word_embedding_1",
-    "top_score": 0.399
+    "top_chunk": "word_embedding_2",
+    "top_score": 0.556
   },
   {
     "id": 11,
     "type": "multi_chunk",
     "file_hit": true,
     "all_files": true,
-    "coverage": 0.71,
-    "top_chunk": "bert_language_model_2",
-    "top_score": 0.593
+    "coverage": 0.67,
+    "top_chunk": "word_embedding_11",
+    "top_score": 0.613
   },
   {
     "id": 12,
@@ -104,8 +104,8 @@
     "file_hit": false,
     "all_files": false,
     "coverage": 0.38,
-    "top_chunk": "bert_language_model_5",
-    "top_score": 0.654
+    "top_chunk": "bert_language_model_11",
+    "top_score": 0.665
   },
   {
     "id": 13,
@@ -114,7 +114,7 @@
     "all_files": true,
     "coverage": 0.92,
     "top_chunk": "okapi_bm25_0",
-    "top_score": 0.736
+    "top_score": 0.699
   },
   {
     "id": 14,
@@ -123,15 +123,15 @@
     "all_files": true,
     "coverage": 1.0,
     "top_chunk": "okapi_bm25_0",
-    "top_score": 0.562
+    "top_score": 0.584
   },
   {
     "id": 15,
     "type": "multi_chunk",
     "file_hit": true,
     "all_files": false,
-    "coverage": 0.58,
-    "top_chunk": "okapi_bm25_3",
+    "coverage": 0.21,
+    "top_chunk": "okapi_bm25_6",
     "top_score": 0.638
   },
   {
@@ -139,9 +139,9 @@
     "type": "lookup",
     "file_hit": true,
     "all_files": true,
-    "coverage": 0.33,
-    "top_chunk": "okapi_bm25_3",
-    "top_score": 0.631
+    "coverage": 0.75,
+    "top_chunk": "okapi_bm25_7",
+    "top_score": 0.592
   },
   {
     "id": 17,
@@ -150,7 +150,7 @@
     "all_files": true,
     "coverage": 0.85,
     "top_chunk": "cosine_similarity_0",
-    "top_score": 0.79
+    "top_score": 0.838
   },
   {
     "id": 18,
@@ -158,16 +158,16 @@
     "file_hit": true,
     "all_files": true,
     "coverage": 0.88,
-    "top_chunk": "cosine_similarity_0",
-    "top_score": 0.768
+    "top_chunk": "cosine_similarity_2",
+    "top_score": 0.817
   },
   {
     "id": 19,
     "type": "multi_chunk",
     "file_hit": true,
     "all_files": false,
-    "coverage": 0.47,
-    "top_chunk": "cosine_similarity_1",
-    "top_score": 0.696
+    "coverage": 0.32,
+    "top_chunk": "cosine_similarity_4",
+    "top_score": 0.704
   }
 ]

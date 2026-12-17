@@ -1,8 +1,8 @@
 import json
 import pathlib
 
-CHUNK_WORDS = 200   # words per chunk
-OVERLAP = 40        # words shared between neighbouring chunks
+CHUNK_WORDS = 100   # words per chunk
+OVERLAP = 20        # words shared between neighbouring chunks
 
 data_dir = pathlib.Path("data")
 chunks = []

@@ -15,8 +15,14 @@ A RAG pipeline with an evaluation harness that measures retrieval and generation
 ## Run
 (TODO)
 
-## Results
-(TODO)
+## Results (retrieval, 19 answerable questions)
+
+| Run | File hit | All-files | Coverage |
+|---|---|---|---|
+| v1: 200-word chunks | 0.95 | 0.84 | 0.77 |
+| v2: 100-word chunks | 0.95 | 0.84 | 0.77 |
+
+Halving the chunk size made no meaningful difference. Full experiment log and failure cases are in [docs/notes.md](docs/notes.md).
 
 ## AI usage
 See [AI_USAGE.md](AI_USAGE.md).
