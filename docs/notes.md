@@ -42,7 +42,7 @@
 ###### \- Caveat: all 21 eval questions come from the original 19 articles, so this does not show that the new articles are retrieved correctly. Possible follow-up: add questions about the new articles.
 
 ###### \- Check: chunks.json and embeddings.npy sizes matched (1047), so the result is not a stale-embeddings artefact.
-- Experiment 4 (strict entity-check prompt, k=10): all three test questions returned "I don't know", so the Google question was over-refused. Lesson: a strict "same entity" rule makes the model refuse paraphrased answers ("Google researchers" vs "company"). Prompt tuning on 3 examples is unreliable; need a generation eval over all 21 questions.
+- Experiment 4: strict entity-check prompt on gemini-3.5-flash-lite (k=10). All three test questions returned "I don't know", including "Which company developed BERT?", whose answering chunk was in the context (source 8 of 10). The strict rule made the lite model over-refuse. An earlier run had a syntax error in the prompt template, but the result held after the template was replaced with a clean copy.
 ## 
 
 ## Failure cases (v1)
