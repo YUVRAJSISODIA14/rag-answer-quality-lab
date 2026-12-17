@@ -39,4 +39,5 @@
 * 1\. Hybrid search (BM25 + vectors), aimed at Q12 and Q16
 * 2\. 100-word chunks with k=6
 * 3\. Strip garbled formula lines before chunking
+* 4\. Reranking: retrieve the top 20 chunks, then re-rank them with a cross-encoder
 
