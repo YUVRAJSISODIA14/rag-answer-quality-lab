@@ -1,7 +1,7 @@
 * \# Notes
 * 
 * \## Setup
-* \- Corpus: 19 English Wikipedia articles (NLP / retrieval), downloaded 16 Dec 2026
+* - Corpus: 29 English Wikipedia articles (NLP / retrieval), downloaded 17 Dec 2026 ("Inverted index" failed to download and was skipped)
 * \- Eval set: 21 questions (19 answerable, 2 unanswerable), written from corpus text
 * \- Embeddings: all-MiniLM-L6-v2 (384 dims), cosine similarity via normalized dot product
 * \- Retrieval: top-k = 3, plain vector search (numpy)
@@ -18,8 +18,9 @@
 * |---|---|---|---|---|---|
 * | v1: 200 words, 40 overlap | 374 | 0.95 | 0.84 | 0.77 | 0.74 |
 * | v2: 100 words, 20 overlap | 745 | 0.95 | 0.84 | 0.77 | 0.79 |
-* 
-* \### Experiment 1: chunk size 200 -> 100 words
+* | v3: 100 words, 20 overlap, 29 articles | 1047 | 0.95 | 0.84 | 0.77 | 0.79 |
+*
+*  \### Experiment 1: chunk size 200 -> 100 words
 * \- Hypothesis: smaller chunks give more focused vectors, so specific facts match better.
 * \- Result: no meaningful change. Only coverage >= 0.6 moved, by one question (14 -> 15 of 19).
 * \- Caveat: with k=3 the smaller chunks supply about half as much text, so the comparison is not fully fair. Possible follow-up: 100-word chunks with k=6.
@@ -29,7 +30,10 @@
 * \- Q16 (BM25 parameters): top chunk was the BM25 variants chunk; the chunk with k1 and b values was not retrieved. Possible cause: garbled formula text from the Wikipedia download adds noise.
 * \- Q2, Q15, Q19: lower coverage, probably only part of the needed text was retrieved.
 * \- "Which company developed BERT?": retrieved BERT chunks but not the intro chunk containing "Google".
-* 
+* ### Experiment 2: corpus 19 -> 29 articles
+- Result: no metric changed. The extra articles did not displace the right chunks in the top 3.
+- Caveat: all 21 eval questions come from the original 19 articles, so this does not show that the new articles are retrieved correctly. Possible follow-up: add questions about the new articles.
+- Check: chunks.json and embeddings.npy sizes matched (1047), so the result is not a stale-embeddings artefact.
 * \## Observations
 * \- Wikipedia math formulas come out garbled in the plain-text download and add noise to chunks. Possible fix: strip formula lines before indexing.
 * \- The embedding model reads about 256 tokens, so the ends of 200-word chunks may be ignored.
