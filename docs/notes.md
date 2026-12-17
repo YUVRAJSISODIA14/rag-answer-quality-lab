@@ -42,7 +42,7 @@
 ###### \- Caveat: all 21 eval questions come from the original 19 articles, so this does not show that the new articles are retrieved correctly. Possible follow-up: add questions about the new articles.
 
 ###### \- Check: chunks.json and embeddings.npy sizes matched (1047), so the result is not a stale-embeddings artefact.
-
+- Experiment 4 (strict entity-check prompt, k=10): all three test questions returned "I don't know", so the Google question was over-refused. Lesson: a strict "same entity" rule makes the model refuse paraphrased answers ("Google researchers" vs "company"). Prompt tuning on 3 examples is unreliable; need a generation eval over all 21 questions.
 ## 
 
 ## Failure cases (v1)
