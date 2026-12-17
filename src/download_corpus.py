@@ -26,6 +26,17 @@ TITLES = [
     "Sentiment analysis",
     "Machine translation",
     "Prompt engineering",
+    "Vector space model",
+    "Inverted index",
+    "Latent semantic analysis",
+    "Generative pre-trained transformer",
+    "Named-entity recognition",
+    "Hallucination (artificial intelligence)",
+    "Text mining",
+    "Semantic search",
+    "Word-sense disambiguation",
+    "Fine-tuning (deep learning)",
+    "Seq2seq",
 ]
 
 out = pathlib.Path("data")

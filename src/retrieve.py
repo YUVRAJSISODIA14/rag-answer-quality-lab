@@ -8,6 +8,7 @@ TOP_K = 3
 with open("data/chunks.json", encoding="utf-8") as f:
     chunks = json.load(f)
 embeddings = np.load("data/embeddings.npy")
+assert len(chunks) == len(embeddings), "chunks.json and embeddings.npy are out of sync - rerun src/index.py"
 model = SentenceTransformer("all-MiniLM-L6-v2")
 
 
