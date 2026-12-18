@@ -43,6 +43,7 @@ The first run builds the corpus, chunks and embeddings automatically if they are
 ## Evaluation set
 21 questions with a source file and reference answer: single-fact lookups, multi-article
 comparisons, and 2 questions whose answers are not in the corpus.
+
 Question 22 is ambiguous ("How does attention work?"); its answer is judged by hand.
 
 ## Results
