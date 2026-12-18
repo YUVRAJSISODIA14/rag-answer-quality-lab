@@ -88,7 +88,7 @@
 
 \- An earlier run hit a syntax error in the prompt template; the result held after the template was replaced with a clean copy.
 
-
+- Experiment 5: hybrid search (BM25 via rank-bm25 + vectors, reciprocal rank fusion). Q12 (Sentence-BERT): the answering chunk word_embedding_15 ranked 29 by vectors, 4 by BM25 and 14 after fusion, so still outside the top 3 and the top 10. The repeated word "BERT" in the question makes BERT-article chunks dominate both rankings. Hybrid search helps but does not fix this question at the k values used. Full results below.
 
 \### Generation eval v1 (gemini-3.8-flash, k=10, strict prompt, 21 questions)
 
