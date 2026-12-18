@@ -5,7 +5,7 @@
 * \- Corpus: 29 English Wikipedia articles (NLP / retrieval), downloaded 17 Dec 2026 ("Inverted index" failed to download and was skipped)
 * Eval set: 21 questions (19 answerable, 2 unanswerable), written from corpus text
 * Embeddings: all-MiniLM-L6-v2 (384 dims), cosine similarity via normalized dot product
-* Retrieval: top-k = 3, plain vector search (numpy)
+* Retrieval:Generation: gemini-3.8-flash, k=10 chunks, temperature 0, strict entity-check prompt.
 
 ## Metrics (eval/retrieval\_eval.py)
 
@@ -43,6 +43,9 @@
 
 ###### \- Check: chunks.json and embeddings.npy sizes matched (1047), so the result is not a stale-embeddings artefact.
 - Experiment 4: strict entity-check prompt on gemini-3.5-flash-lite (k=10). All three test questions returned "I don't know", including "Which company developed BERT?", whose answering chunk was in the context (source 8 of 10). The strict rule made the lite model over-refuse. An earlier run had a syntax error in the prompt template, but the result held after the template was replaced with a clean copy.
+
+- Experiment 4 result: with the strict entity-check prompt, gemini-3.5-flash-lite refused all three test questions (over-refusal), while gemini-3.8-flash answered all three correctly (Google; "I don't know" for BERT-LARGE cost; "I don't know" for the word2vec language). Model strength mattered more than prompt wording. Caveat: only 3 questions tested; full evaluation pending.
+
 ## 
 
 ## Failure cases (v1)
