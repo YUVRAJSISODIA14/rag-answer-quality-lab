@@ -6,7 +6,7 @@
 
 \- Corpus: 29 English Wikipedia articles (NLP / retrieval), downloaded 17 Dec 2026 ("Inverted index" failed to download and was skipped)
 
-\- Eval set: 21 questions (19 answerable, 2 unanswerable), written from corpus text
+\- Eval set:22 questions (19 answerable, 2 unanswerable, 1 ambiguous), written from corpus text
 
 \- Chunking: 100 words, 20 overlap (1,047 chunks)
 
