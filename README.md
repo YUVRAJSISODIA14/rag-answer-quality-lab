@@ -23,11 +23,15 @@ Create a `.env` file with your Gemini API key (never commit it):
     GEMINI_API_KEY=your-key-here
 
 ## Run
-    python src/download_corpus.py     # download the articles
-    python src/chunk.py               # split into chunks
-    python src/index.py               # embed the chunks
-    python src/retrieve.py "your question"
-    python src/generate.py "your question"
+      python src/pipeline.py "your question"            # vector retrieval + Gemini answer
+    python src/pipeline.py --hybrid "your question"   # hybrid (BM25 + vectors) retrieval
+
+The first run builds the corpus, chunks and embeddings automatically if they are missing
+(download_corpus.py, chunk.py, index.py). Evaluation:
+
+    python eval/retrieval_eval.py     # retrieval metrics (no API calls)
+    python eval/hybrid_eval.py        # hybrid retrieval metrics (no API calls)
+    python eval/generation_eval.py    # generation outcomes (uses the Gemini API, 21 requests) 
 
 ## Pipeline
 1. Chunking: 100-word chunks with 20-word overlap (1,047 chunks).
