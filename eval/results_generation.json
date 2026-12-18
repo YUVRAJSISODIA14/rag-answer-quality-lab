@@ -103,51 +103,51 @@
     {
       "id": 15,
       "type": "multi_chunk",
-      "outcome": "api_failure",
-      "coverage": null,
-      "answer": ""
+      "outcome": "wrong_refusal",
+      "coverage": 0.04,
+      "answer": "I don't know based on the provided documents."
     },
     {
       "id": 16,
       "type": "lookup",
-      "outcome": "api_failure",
-      "coverage": null,
-      "answer": ""
+      "outcome": "correct",
+      "coverage": 0.83,
+      "answer": "BM25 uses the free parameters $k_1$ and $b$. In the absence of advanced optimization, their values are usually chosen as $k_1 \\in [1.2, 2.0]$ and $b = 0.75$ [3], [8]."
     },
     {
       "id": 17,
       "type": "lookup",
-      "outcome": "api_failure",
-      "coverage": null,
-      "answer": ""
+      "outcome": "correct",
+      "coverage": 0.77,
+      "answer": "Cosine similarity is a measure of similarity between two non-zero vectors defined in an inner product space, equal to the cosine of the angle between them (the dot product of the vectors divided by the product of their lengths) [1]. \n\nIt generally takes values in the interval [\u22121, +1] [1], [10]. In contexts such as information retrieval where frequencies cannot be negative, it ranges from 0 to 1 [10]."
     },
     {
       "id": 18,
       "type": "lookup",
-      "outcome": "api_failure",
-      "coverage": null,
-      "answer": ""
+      "outcome": "correct",
+      "coverage": 0.67,
+      "answer": "Cosine similarity is useful for comparing documents because it measures how similar two documents are likely to be in terms of their subject matter, independently of their length (serving as a method to normalize document length during comparison) [1], [2]. Additionally, it has low complexity for sparse vectors since only non-zero coordinates are considered [1], and it is well-suited for data where frequency is more important than absolute values [5]."
     },
     {
       "id": 19,
       "type": "multi_chunk",
-      "outcome": "api_failure",
-      "coverage": null,
-      "answer": ""
+      "outcome": "check_by_hand",
+      "coverage": 0.53,
+      "answer": "- **Cosine similarity** normalizes document length during comparison, measuring similarity independently of the length of the documents [1], [2].\n- **BM25** uses a component of term frequency normalization by document length (factoring in document length relative to average document length, $\\frac{|D|}{\\text{avgdl}}$, with parameter $b$) [6], [7]."
     },
     {
       "id": 20,
       "type": "unanswerable",
-      "outcome": "api_failure",
+      "outcome": "correct_refusal",
       "coverage": null,
-      "answer": ""
+      "answer": "I don't know based on the provided documents."
     },
     {
       "id": 21,
       "type": "unanswerable",
-      "outcome": "api_failure",
+      "outcome": "correct_refusal",
       "coverage": null,
-      "answer": ""
+      "answer": "I don't know based on the provided documents."
     }
   ]
 }
