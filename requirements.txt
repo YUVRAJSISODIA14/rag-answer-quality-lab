@@ -5,3 +5,4 @@ rank-bm25
 ragas
 datasets
 python-dotenv
+google-genai
