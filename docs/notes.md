@@ -56,6 +56,7 @@
 * Q2, Q15, Q19: lower coverage, probably only part of the needed text was retrieved.
 * "Which company developed BERT?": retrieved BERT chunks but not the intro chunk containing "Google".
 
+- Constraint: gemini-3.8-flash free tier allows 5 requests/minute and 20 requests/day (AI Studio rate-limit page, Dec 2026). A full 21-question generation eval cannot finish in one day; the eval script saves after each question and resumes.
 ## 
 
 ## Observations
