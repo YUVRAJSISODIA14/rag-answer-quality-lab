@@ -1,0 +1,135 @@
+[
+  {
+    "id": 1,
+    "type": "lookup",
+    "file_hit": true,
+    "all_files": true,
+    "coverage": 1.0
+  },
+  {
+    "id": 2,
+    "type": "lookup",
+    "file_hit": true,
+    "all_files": true,
+    "coverage": 0.8
+  },
+  {
+    "id": 3,
+    "type": "lookup",
+    "file_hit": true,
+    "all_files": true,
+    "coverage": 1.0
+  },
+  {
+    "id": 4,
+    "type": "lookup",
+    "file_hit": true,
+    "all_files": true,
+    "coverage": 1.0
+  },
+  {
+    "id": 5,
+    "type": "lookup",
+    "file_hit": true,
+    "all_files": true,
+    "coverage": 0.83
+  },
+  {
+    "id": 6,
+    "type": "multi_chunk",
+    "file_hit": true,
+    "all_files": true,
+    "coverage": 1.0
+  },
+  {
+    "id": 7,
+    "type": "lookup",
+    "file_hit": true,
+    "all_files": true,
+    "coverage": 1.0
+  },
+  {
+    "id": 8,
+    "type": "lookup",
+    "file_hit": true,
+    "all_files": true,
+    "coverage": 0.92
+  },
+  {
+    "id": 9,
+    "type": "lookup",
+    "file_hit": true,
+    "all_files": true,
+    "coverage": 1.0
+  },
+  {
+    "id": 10,
+    "type": "lookup",
+    "file_hit": true,
+    "all_files": true,
+    "coverage": 1.0
+  },
+  {
+    "id": 11,
+    "type": "multi_chunk",
+    "file_hit": true,
+    "all_files": true,
+    "coverage": 0.58
+  },
+  {
+    "id": 12,
+    "type": "lookup",
+    "file_hit": false,
+    "all_files": false,
+    "coverage": 0.31
+  },
+  {
+    "id": 13,
+    "type": "lookup",
+    "file_hit": true,
+    "all_files": true,
+    "coverage": 0.92
+  },
+  {
+    "id": 14,
+    "type": "lookup",
+    "file_hit": true,
+    "all_files": true,
+    "coverage": 1.0
+  },
+  {
+    "id": 15,
+    "type": "multi_chunk",
+    "file_hit": true,
+    "all_files": false,
+    "coverage": 0.5
+  },
+  {
+    "id": 16,
+    "type": "lookup",
+    "file_hit": true,
+    "all_files": true,
+    "coverage": 0.75
+  },
+  {
+    "id": 17,
+    "type": "lookup",
+    "file_hit": true,
+    "all_files": true,
+    "coverage": 0.85
+  },
+  {
+    "id": 18,
+    "type": "lookup",
+    "file_hit": true,
+    "all_files": true,
+    "coverage": 0.88
+  },
+  {
+    "id": 19,
+    "type": "multi_chunk",
+    "file_hit": true,
+    "all_files": false,
+    "coverage": 0.32
+  }
+]
