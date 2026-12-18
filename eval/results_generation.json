@@ -1,0 +1,153 @@
+{
+  "model": "gemini-3.8-flash",
+  "k": 10,
+  "rows": [
+    {
+      "id": 1,
+      "type": "lookup",
+      "outcome": "correct",
+      "coverage": 0.83,
+      "answer": "BERT was developed by Google (published by Google researchers) [8] and introduced in 2018 [6]."
+    },
+    {
+      "id": 2,
+      "type": "lookup",
+      "outcome": "correct",
+      "coverage": 0.8,
+      "answer": "BERT is trained on masked language modeling and next sentence prediction (NSP) [2], [4]."
+    },
+    {
+      "id": 3,
+      "type": "lookup",
+      "outcome": "correct",
+      "coverage": 1.0,
+      "answer": "The two original BERT model sizes were BERTBASE, with 110 million parameters, and BERTLARGE, with 340 million parameters [3]."
+    },
+    {
+      "id": 4,
+      "type": "lookup",
+      "outcome": "correct",
+      "coverage": 1.0,
+      "answer": "BERT was originally trained on the Toronto BookCorpus (800M words) and English Wikipedia (2,500M words, filtered without lists, tables, and headers) [1], [2], [4]."
+    },
+    {
+      "id": 5,
+      "type": "lookup",
+      "outcome": "correct",
+      "coverage": 0.83,
+      "answer": "\"BERTology\" is the study that attempts to interpret what is learned by models such as BERT, ELMo, and GPT-2 [1], [2]."
+    },
+    {
+      "id": 6,
+      "type": "multi_chunk",
+      "outcome": "correct",
+      "coverage": 1.0,
+      "answer": "On March 11, 2020, 24 smaller models were released, with the smallest being BERTTINY with just 4 million parameters [1]."
+    },
+    {
+      "id": 7,
+      "type": "lookup",
+      "outcome": "correct",
+      "coverage": 1.0,
+      "answer": "The transformer architecture was introduced in the 2017 paper \"Attention Is All You Need\" [1], [2]."
+    },
+    {
+      "id": 8,
+      "type": "lookup",
+      "outcome": "correct",
+      "coverage": 0.92,
+      "answer": "Typically, a word embedding is a real-valued vector that encodes the meaning of a word, and words that are closer in the vector space are expected to be similar in meaning [1]."
+    },
+    {
+      "id": 9,
+      "type": "lookup",
+      "outcome": "correct",
+      "coverage": 0.83,
+      "answer": "Word2Vec was created in 2013 by a team at Google including Tom\u00e1\u0161 Mikolov, Kai Chen, Greg Corrado, Ilya Sutskever, and Jeff Dean [1], [2]."
+    },
+    {
+      "id": 10,
+      "type": "lookup",
+      "outcome": "correct",
+      "coverage": 1.0,
+      "answer": "The idea was proposed by John Rupert Firth in a 1957 article [1]."
+    },
+    {
+      "id": 11,
+      "type": "multi_chunk",
+      "outcome": "check_by_hand",
+      "coverage": 0.5,
+      "answer": "Static word embeddings produce context-independent representations, generating only a single representation for each word in the vocabulary regardless of context [2], [7]. Contextual embeddings like BERT address this by operating at the token level, taking surrounding context into account so each occurrence of a word receives its own embedding reflecting how meaning varies across sentences [2], [7], [9]."
+    },
+    {
+      "id": 12,
+      "type": "lookup",
+      "outcome": "wrong_refusal",
+      "coverage": 0.0,
+      "answer": "I don't know based on the provided documents."
+    },
+    {
+      "id": 13,
+      "type": "lookup",
+      "outcome": "correct",
+      "coverage": 1.0,
+      "answer": "\"BM\" stands for \"best matching\" [1]. It is a ranking function used by search engines to estimate the relevance of documents to a given search query [1]."
+    },
+    {
+      "id": 14,
+      "type": "lookup",
+      "outcome": "correct",
+      "coverage": 1.0,
+      "answer": "It comes from the Okapi information retrieval system, which was the first system to use the ranking function, implemented at London's City University in the 1980s and 1990s [1], [2]."
+    },
+    {
+      "id": 15,
+      "type": "multi_chunk",
+      "outcome": "api_failure",
+      "coverage": null,
+      "answer": ""
+    },
+    {
+      "id": 16,
+      "type": "lookup",
+      "outcome": "api_failure",
+      "coverage": null,
+      "answer": ""
+    },
+    {
+      "id": 17,
+      "type": "lookup",
+      "outcome": "api_failure",
+      "coverage": null,
+      "answer": ""
+    },
+    {
+      "id": 18,
+      "type": "lookup",
+      "outcome": "api_failure",
+      "coverage": null,
+      "answer": ""
+    },
+    {
+      "id": 19,
+      "type": "multi_chunk",
+      "outcome": "api_failure",
+      "coverage": null,
+      "answer": ""
+    },
+    {
+      "id": 20,
+      "type": "unanswerable",
+      "outcome": "api_failure",
+      "coverage": null,
+      "answer": ""
+    },
+    {
+      "id": 21,
+      "type": "unanswerable",
+      "outcome": "api_failure",
+      "coverage": null,
+      "answer": ""
+    }
+  ]
+}
