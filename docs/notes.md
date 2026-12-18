@@ -44,6 +44,7 @@
 
 | v3: 100 words, 20 overlap, bigger corpus | 29 | 1047 | 0.95 | 0.84 | 0.77 | 0.79 |
 
+| v4: v3 + hybrid search (BM25 + vectors, RRF) | 29 | 1047 | 0.95 | 0.84 | 0.82 | (fill in) |
 
 
 \### Experiment 1: chunk size 200 -> 100 words
@@ -88,7 +89,7 @@
 
 \- An earlier run hit a syntax error in the prompt template; the result held after the template was replaced with a clean copy.
 
-- Experiment 5: hybrid search (BM25 via rank-bm25 + vectors, reciprocal rank fusion). Q12 (Sentence-BERT): the answering chunk word_embedding_15 ranked 29 by vectors, 4 by BM25 and 14 after fusion, so still outside the top 3 and the top 10. The repeated word "BERT" in the question makes BERT-article chunks dominate both rankings. Hybrid search helps but does not fix this question at the k values used. Full results below.
+- Experiment 5: hybrid search (BM25 via rank-bm25 + vectors, reciprocal rank fusion, k=3, same chunks and corpus as v3). File hit 0.95 and all-files 0.84 unchanged; coverage 0.77 -> 0.82 (about one question's worth, so not conclusive). Q16 (BM25 parameters) improved to 0.75 coverage (it was 0.33 in the first 200-word run, so not a controlled comparison). Q12 (Sentence-BERT) still a file miss: the answering chunk ranked 29 by vectors, 4 by BM25 and 14 after fusion, with BERT-article chunks filling the top slots. Two-article questions Q15 and Q19 scored slightly lower (0.50, 0.32). Hybrid search helps with exact terms but does not solve the multi-article or repeated-term cases. Results in eval/results_hybrid.json.
 
 \### Generation eval v1 (gemini-3.8-flash, k=10, strict prompt, 21 questions)
 
