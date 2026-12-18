@@ -56,6 +56,9 @@
 * Q2, Q15, Q19: lower coverage, probably only part of the needed text was retrieved.
 * "Which company developed BERT?": retrieved BERT chunks but not the intro chunk containing "Google".
 
+- Q15 prompt test (single question, no saved results changed): adding "For comparison questions, combine the relevant facts from different context passages" to the prompt turned the v1 refusal into a correct comparison answer. So the Q15 wrong refusal was caused by the prompt, not by retrieval. Only one question was tested, because of the free-tier quota (20 requests/day); the effect on the other questions is unknown.
+- v1 generation results are kept in eval/results_generation_v1.json.
+
 - Constraint: gemini-3.8-flash free tier allows 5 requests/minute and 20 requests/day (AI Studio rate-limit page, Dec 2026). A full 21-question generation eval cannot finish in one day; the eval script saves after each question and resumes.
 ## 
 
