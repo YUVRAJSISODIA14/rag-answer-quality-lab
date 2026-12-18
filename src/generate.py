@@ -31,7 +31,7 @@ def answer(question, k=K):
     )
     prompt = TEMPLATE.format(context=context, question=question)
 
-    for attempt in range(4):
+    for attempt in range(2):
         try:
             resp = client.models.generate_content(
                 model=MODEL,
