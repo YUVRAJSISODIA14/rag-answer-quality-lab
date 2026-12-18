@@ -66,7 +66,9 @@
 * The embedding model reads about 256 tokens, so the ends of 200-word chunks may be ignored.
 * The eval set is small (19 answerable questions), so one question moves a metric by about 0.05. Small differences are not evidence.
 
-## Ideas to test next
+- Generation eval v1, hand-reviewed (gemini-3.8-flash, k=10, strict entity-check prompt): 17/19 answerable correct, 2 wrong refusals (Q12 Sentence-BERT, Q15 BM25 vs word embeddings), 2/2 unanswerable correctly refused, 0 hallucinations. Q11 and Q19 were flagged by the keyword check but judged correct by hand (different wording). Both unanswerable questions were refused, including BERT-LARGE cost, which the looser prompt had answered with the BERT-BASE figure.
+
+##Ideas to test next
 
 1\. Hybrid search (BM25 + vectors), aimed at Q12 and Q16
 2. 100-word chunks with k=6
