@@ -14,7 +14,7 @@ Articles are split into 100-word chunks (1,047 chunks), embedded with all-MiniLM
 
 \## Results
 
-\- Retrieval hit rate (a correct source file in the top 3): 0.95 on 19 answerable questions. Chunk size (200 vs 100 words) and corpus size (19 vs 29 articles) did not change it. Hybrid search (BM25 + vectors) raised keyword coverage from 0.77 to 0.82, about one question's worth.
+\- Retrieval hit rate (a chunk from a correct source article is in the top 3): 0.95 on 19 answerable questions. This is a file-level measure: it does not show that the chunk containing the answer was retrieved. Chunk size (200 vs 100 words) and corpus size (19 vs 29 articles) did not change it. Hybrid search (BM25 + vectors) raised keyword coverage from 0.77 to 0.82, about one question's worth.
 
 \- Generation: 17 of 19 answerable questions correct and both unanswerable questions correctly refused, after hand review of the script's labels.
 
