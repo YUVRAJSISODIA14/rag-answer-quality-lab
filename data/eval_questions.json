@@ -145,6 +145,13 @@
     "question": "Which programming language was word2vec originally written in?",
     "reference_answer": "NOT IN CORPUS. The corpus only mentions language implementations of doc2vec (C, Python, Java/Scala), not the original word2vec.",
     "source_file": "none"
+  },
+  {
+    "id": 22,
+    "type": "ambiguous",
+    "question": "How does attention work?",
+    "reference_answer": "The question is ambiguous. In machine learning, attention assigns weights that express the importance of each token relative to the others in a sequence, so a token has direct access to any part of the sequence instead of only through the previous state; schematically it sums query-key dot products applied to values. It was developed for RNN encoder-decoder translation (seq2seq) and later became self-attention in the 2017 Transformer. The corpus also mentions selective attention in humans (neuroscience), which inspired it.",
+    "source_file": "attention_machine_learning.txt"
   }
 ]
 

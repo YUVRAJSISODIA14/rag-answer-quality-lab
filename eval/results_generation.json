@@ -148,6 +148,13 @@
       "outcome": "correct_refusal",
       "coverage": null,
       "answer": "I don't know based on the provided documents."
+    },
+    {
+      "id": 22,
+      "type": "ambiguous",
+      "outcome": "check_by_hand",
+      "coverage": 0.35,
+      "answer": "In machine learning, attention works by determining the importance of each component in a sequence relative to other components, assigning weights to represent importance (such as to each word in natural language processing) and encoding token embeddings across the sequence [4]. It allows a token direct, equal access to any part of a sentence rather than only through the previous state [8]. Furthermore, projection matrices determine how attended tokens influence the information passed to subsequent layers and final outputs, allowing the model to capture complex and long-range dependencies across layers [2]."
     }
   ]
 }
