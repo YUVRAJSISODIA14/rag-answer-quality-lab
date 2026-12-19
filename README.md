@@ -81,11 +81,13 @@ Labels came from a keyword script and were then reviewed by hand.
 - **Q15 (BM25 vs word embeddings): prompt failure.** Both needed chunks were in the 10 passed to the model, but it refused. Adding one sentence to the prompt ("combine the relevant facts from different context passages") produced a correct answer in a single-question test. The full set was not rerun, because of the API quota.
 - **Q16 (BM25 parameters):** improved with hybrid search, which suits exact terms like k1 and b.
 - **Wikipedia formulas:** math comes out garbled in the plain-text download and adds noise to chunks.
+- **Q22 (ambiguous: "How does attention work?"):** the answer explained the machine-learning meaning correctly but did not mention other readings or ask which was meant. Judged partial by hand. The prompt has no instruction about ambiguous questions.
 
 ## What I would try next
 - Reranking: retrieve about 20 chunks, then re-rank with a cross-encoder.
 - Rerun all 21 generation questions with the comparison-question prompt sentence and hybrid retrieval.
-- A larger eval set that includes questions about the 10 added articles and an ambiguous question.
+- A larger eval set that includes questions about the 10 added articles and more ambiguous questions.
+- Prompt instruction to acknowledge ambiguous questions.
 - RAGAS metrics (faithfulness, context precision and recall) on top of the keyword-based checks.
 
 ## Limitations
