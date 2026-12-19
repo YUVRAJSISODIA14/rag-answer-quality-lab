@@ -6,7 +6,7 @@
 
 \- Corpus: 29 English Wikipedia articles (NLP / retrieval), downloaded 17 Dec 2026 ("Inverted index" failed to download and was skipped)
 
-\- Eval set: 21 questions (19 answerable, 2 unanswerable), written from corpus text
+\- Eval set:22 questions (19 answerable, 2 unanswerable, 1 ambiguous), written from corpus text
 
 \- Chunking: 100 words, 20 overlap (1,047 chunks)
 
@@ -92,6 +92,8 @@
 
 * Experiment 5: hybrid search (BM25 via rank-bm25 + vectors, reciprocal rank fusion, k=3, same chunks and corpus as v3). File hit 0.95 and all-files 0.84 unchanged; coverage 0.77 -> 0.82 (about one question's worth, so not conclusive). Q16 (BM25 parameters) improved to 0.75 coverage (it was 0.33 in the first 200-word run, so not a controlled comparison). Q12 (Sentence-BERT) still a file miss: the answering chunk ranked 29 by vectors, 4 by BM25 and 14 after fusion, with BERT-article chunks filling the top slots. Two-article questions Q15 and Q19 scored slightly lower (0.50, 0.32). Hybrid search helps with exact terms but does not solve the multi-article or repeated-term cases. Results in eval/results\_hybrid.json.
 
+Q22 (ambiguous: "How does attention work?"), added after the main run (1 extra request): the answer correctly explained the machine-learning meaning (weights for relative importance; direct access to any token) but did not mention other readings (e.g. human selective attention, seq2seq vs self-attention) or ask for clarification. Judged by hand as partial: right content, silent on the ambiguity. The prompt has no instruction about ambiguous questions; adding one ("if the question has several readings, say so") is a candidate fix, untested because of the API quota.
+
 \### Generation eval v1 (gemini-3.8-flash, k=10, strict prompt, 21 questions)
 
 \- Script labels: 15 correct, 2 check-by-hand, 2 wrong refusals, 2 correct refusals, 0 hallucinations.
@@ -170,3 +172,4 @@
 
 5\. Add a comparison-question sentence to the prompt, then rerun all 21 questions as v2
 
+6\. Prompt instruction to acknowledge ambiguous questions.
