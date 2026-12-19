@@ -50,6 +50,8 @@ Question 22 is ambiguous ("How does attention work?"); its answer is judged by h
 
 ## Results
 
+One-page write-up: [docs/writeup.md](docs/writeup.md)
+
 ### Retrieval (19 answerable questions, top-3 chunks)
 
 | Run | Articles | Chunks | File hit | All-files | Coverage |
