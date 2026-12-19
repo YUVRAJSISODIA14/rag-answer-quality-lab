@@ -22,6 +22,8 @@ Create a `.env` file with your Gemini API key (never commit it):
 
     GEMINI_API_KEY=your-key-here
 
+Setup and the pipeline command were tested from a fresh clone on Windows (Python 3.14), 19 Dec 2026.
+
 ## Run
       python src/pipeline.py "your question"            # vector retrieval + Gemini answer
     python src/pipeline.py --hybrid "your question"   # hybrid (BM25 + vectors) retrieval
