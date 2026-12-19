@@ -18,6 +18,7 @@ I reviewed, ran, and understood everything I kept.
 | 2026-12-18 | Claude | Generation script and prompt debugging | src/generate.py (retrieve, build prompt, call Gemini) and the strict entity-check prompt | Tested prompts and two models myself, found the lite model over-refused and gemini-3.8-flash answered all three test questions correctly |
 | 2026-12-18 | Claude | Hybrid search and its evaluation | src/hybrid.py (BM25 + vector fusion) and eval/hybrid_eval.py | Ran it, compared against my vector-only baseline, and diagnosed the Sentence-BERT miss by checking chunk ranks |
 | 2026-12-18 | Claude | One-command pipeline | src/pipeline.py (retrieve, prompt, Gemini call, auto-build of missing data) and the README Run section | Ran it end to end and checked the answer and sources |
+| 2026-12-19 | Claude | One-page write-up | Structure and first draft of docs/writeup.md from my experiment notes and results | Checked every claim and number against my own runs and notes before submitting |
 
 ## Rule for myself
 Add a row every time I paste in or adapt AI-written code or text. Note anything I changed or rejected.
